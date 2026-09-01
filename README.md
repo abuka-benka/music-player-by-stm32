@@ -1,9 +1,23 @@
-# a music player by stm-32
+# STM32 音乐播放器
 
-Implemented a music player that has the function of playing three songs by switching through buttons,I am so exited ! QwQ
+基于 **STM32** 的音乐播放器，内置 **3 首歌曲**，通过**按键切换**播放。
 
-<div align="center">
-  <h3>🎬 项目演示</h3>
-  <video src="player.mp4" width="80%" controls></video>
-  <p><em>点击播放按钮观看演示</em></p>
-</div>
+## 成品展示
+
+[![STM32音乐播放器 - 演示视频](https://cdn.jsdelivr.net/gh/abuka-benka/img@main/QQ20260901-223828.png)](https://www.bilibili.com/video/BV1AEmnBmEB7)
+
+> 🔗 点击上方图片，或 [直接前往 B 站观看完整演示](https://www.bilibili.com/video/BV1AEmnBmEB7)
+>
+> 支持 3 首歌曲按键切换播放
+
+## 功能
+
+- 内置 3 首歌曲
+- 按键切换播放
+
+## 操作说明
+
+| 按键 | 功能 |
+| :---: | :--- |
+| 按键 1 | 循环切换下一首 |
+| 按键 2 | 开关 |
